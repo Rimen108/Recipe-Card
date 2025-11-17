@@ -1,0 +1,31 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Pâtes Carbonara",
+      "preparationTime": "20 min",
+      "difficulty": "Facile",
+      "description": "Une délicieuse recette de pâtes carbonara traditionnelle",
+      "ingredients": ["pâtes", "lardons", "œufs", "parmesan", "crème"],
+      "instructions": "Cuire les pâtes, faire revenir les lardons, mélanger avec les œufs et le parmesan"
+    },
+    {
+      "id": 2,
+      "name": "Bœuf Bourguignon",
+      "preparationTime": "3h",
+      "difficulty": "Difficile",
+      "description": "Un plat traditionnel français riche en saveurs",
+      "ingredients": ["bœuf", "vin rouge", "carottes", "oignons", "champignons"],
+      "instructions": "Faire mariner la viande, faire revenir les légumes, cuire longuement au four"
+    },
+    {
+      "id": 3,
+      "name": "Salade César",
+      "preparationTime": "15 min",
+      "difficulty": "Facile",
+      "description": "Une salade fraîche et croquante",
+      "ingredients": ["laitue", "croûtons", "parmesan", "sauce césar", "poulet"],
+      "instructions": "Laver la laitue, préparer la sauce, assembler tous les ingrédients"
+    }
+  ]
+}
